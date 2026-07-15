@@ -1,0 +1,21 @@
+## Virtual Environment
+venv/
+
+## Python
+__pycache__/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## Environment variables
+.env 
+
+## VS Code
+.vscode/
+
+## PyCharm
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
